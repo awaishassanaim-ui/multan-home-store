@@ -3,63 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multan Home Store</title>
-<meta name="claude:search" content="A sample online home-goods store for Multan, Pakistan, selling 25 kitchen, decor, solar and bathroom products. Shoppers browse categories, search by text or upload a photo to find visually similar products, add items and combo packs to a cart, and check out with cash on delivery. Blue-and-white Multani tile styling with an English and Urdu switch. Also called an e-commerce demo, online shop or storefront.">
-<meta name="description" content="Multan Home Store: affordable kitchen, decor, solar and bathroom products delivered across Pakistan. Search by photo, cash on delivery.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%2710%27 fill=%27%231d3c9e%27/%3E%3Cpath d=%27M20 5l4 11 11 4-11 4-4 11-4-11-11-4 11-4z%27 fill=%27%23fff%27/%3E%3Ccircle cx=%2720%27 cy=%2720%27 r=%274%27 fill=%27%231f9bb0%27/%3E%3C/svg%3E">
+<title>Homecast</title>
+<meta name="claude:search" content="Homecast, a sample online home-goods store shipping from Multan across Pakistan, selling 25 kitchen, decor, solar and bathroom products. Shoppers browse categories, search by text or upload a photo to find visually similar products, add items and combo packs to a cart, and check out with cash on delivery. Bright orange-and-white marketplace layout with a mobile bottom bar and an English and Urdu switch. Also called an e-commerce demo, online shop or storefront.">
+<meta name="description" content="Homecast: affordable kitchen, decor, solar and bathroom products delivered across Pakistan. Search by photo, cash on delivery.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%2710%27 fill=%27%23f26100%27/%3E%3Cpath d=%27M6 19.5 20 8l14 11.5V32a2 2 0 0 1-2 2h-8v-9h-8v9H8a2 2 0 0 1-2-2z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@500;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1230);--ink:light-dark(#141a33,#eef1fb);--mut:light-dark(#596080,#a9b1d3);--line:light-dark(#e2e6f1,#26305c);--card:light-dark(#ffffff,#121b42);--wash:light-dark(#eef3ff,#16204d);--co:#1d3c9e;--coi:light-dark(#1d3c9e,#9db3ff);--tq:#1f9bb0;--sf:#f4a21d;--ok:light-dark(#137a4b,#5fd39b);--bad:light-dark(#b42318,#ff8a80);--r:14px}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--bg2:#ffffff;--ink:#222222;--mut:#737373;--line:#ececec;--card:#ffffff;--wash:#f5f5f5;--co:#f26100;--coi:#c24e00;--pr:#e35400;--tq:#0a8800;--sf:#f26100;--ok:#0a8800;--bad:#d92d20;--r:14px;--fh:"Inter";--fb:"Inter"}
+/* brand fonts: change --fh (headings) and --fb (body) above, and the Google Fonts link */
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
-:lang(ur) body,:lang(ur) button,:lang(ur) input,:lang(ur) select,:lang(ur) textarea{font-family:"Noto Nastaliq Urdu","DM Sans",serif;line-height:2.05}
-h1,h2,h3{font-family:Outfit,"DM Sans",sans-serif;line-height:1.08;margin:0;color:var(--ink)}:lang(ur) h1,:lang(ur) h2,:lang(ur) h3{font-family:"Noto Nastaliq Urdu",serif;line-height:1.9}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fb),system-ui,sans-serif;overflow-x:clip}
+:lang(ur) body,:lang(ur) button,:lang(ur) input,:lang(ur) select,:lang(ur) textarea{font-family:"Noto Nastaliq Urdu",var(--fb),serif;line-height:2.05}
+h1,h2,h3{font-family:var(--fh),var(--fb),sans-serif;line-height:1.08;margin:0;color:var(--ink)}:lang(ur) h1,:lang(ur) h2,:lang(ur) h3{font-family:"Noto Nastaliq Urdu",serif;line-height:1.9}
 a{color:var(--coi)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--sf);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 18px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--co);color:#fff;font-weight:700;text-decoration:none}.btn:hover{filter:brightness(1.12)}
-.btn.alt{background:transparent;color:var(--coi);box-shadow:inset 0 0 0 2px currentColor}.btn.sf{background:var(--sf);color:#1b1300}.btn.sm{min-height:40px;padding:0 14px;font-size:14px}.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.alt{background:transparent;color:var(--coi);box-shadow:inset 0 0 0 2px currentColor}.btn.sf{background:#222;color:#fff}.btn.sm{min-height:40px;padding:0 14px;font-size:14px}.btn[disabled]{opacity:.5;cursor:not-allowed}
 [dir=rtl] svg.i.flip{transform:scaleX(-1)}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.tile-bg{background-color:var(--wash);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%231d3c9e' stroke-opacity='.22' stroke-width='2'%3E%3Cpath d='M42 14l7.5 20.5L70 42l-20.5 7.5L42 70l-7.5-20.5L14 42l20.5-7.5z'/%3E%3Ccircle cx='42' cy='42' r='30'/%3E%3C/g%3E%3Ccircle cx='42' cy='42' r='6' fill='%231f9bb0' fill-opacity='.35'/%3E%3Cg fill='%231f9bb0' fill-opacity='.22'%3E%3Cpath d='M0 0h12A12 12 0 0 1 0 12zM84 0v12A12 12 0 0 1 72 0zM0 84V72a12 12 0 0 1 12 12zM84 84H72a12 12 0 0 1 12-12z'/%3E%3C/g%3E%3C/svg%3E")}
+.tile-bg{background-color:#fff4ea;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23f26100' stroke-opacity='.16' stroke-width='2'%3E%3Cpath d='M42 14l7.5 20.5L70 42l-20.5 7.5L42 70l-7.5-20.5L14 42l20.5-7.5z'/%3E%3Ccircle cx='42' cy='42' r='30'/%3E%3C/g%3E%3Ccircle cx='42' cy='42' r='6' fill='%23f26100' fill-opacity='.25'/%3E%3Cg fill='%23ffb27a' fill-opacity='.35'%3E%3Cpath d='M0 0h12A12 12 0 0 1 0 12zM84 0v12A12 12 0 0 1 72 0zM0 84V72a12 12 0 0 1 12 12zM84 84H72a12 12 0 0 1 12-12z'/%3E%3C/g%3E%3C/svg%3E")}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.ann{background:var(--co);color:#fff;font-size:14px;text-align:center;padding:7px 12px}
-header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.ann{background:#ecf8e8;color:#0a6b00;font-size:13.5px;font-weight:600;display:flex;gap:26px;justify-content:safe center;padding:7px 14px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.ann span{display:flex;gap:6px;align-items:center;flex:none}.ann svg.i{width:17px;height:17px}
+header{position:sticky;top:0;z-index:30;background:var(--co);color:#fff;box-shadow:0 2px 10px rgb(0 0 0/.08)}
 .hd{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;padding-block:12px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.logo b{font:800 21px/1 Outfit,sans-serif;letter-spacing:-.01em}.logo small{display:block;font-size:12.5px;color:var(--mut);font-weight:500;margin-top:3px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo b{font:800 26px/1 var(--fh),sans-serif;letter-spacing:-.04em;text-transform:lowercase}.logo small{display:block;font-size:12.5px;color:rgb(255 255 255/.88);font-weight:500;margin-top:4px}
 :lang(ur) .logo b{font:700 19px/1.6 "Noto Nastaliq Urdu",serif}:lang(ur) .logo small{margin-top:0;line-height:1.6}
-.mark{width:42px;height:42px;border-radius:12px;background:var(--co);display:grid;place-items:center;flex:none}
-.sbar{position:relative;display:flex;align-items:center;background:var(--wash);border:2px solid transparent;border-radius:999px;padding-inline:6px;min-height:50px;transition:border-color .15s}
-.sbar:focus-within,.sbar.drag{border-color:var(--co);background:var(--bg)}
+.mark{width:42px;height:42px;border-radius:12px;background:#fff;display:grid;place-items:center;flex:none}
+.sbar{position:relative;display:flex;align-items:center;background:#fff;border:2px solid #fff;color:var(--ink);border-radius:999px;padding-inline:6px;min-height:50px;transition:border-color .15s}
+.sbar:focus-within,.sbar.drag{border-color:#222;background:#fff}
 .sbar input{flex:1;border:0;background:none;padding:0 10px;font-size:16px;height:46px;outline:none}
 .ib{display:grid;place-items:center;width:42px;height:42px;border:0;border-radius:999px;background:none;color:var(--ink);position:relative}.ib:hover{background:var(--wash)}
 .ib.cam{background:var(--co);color:#fff}.ib.cam:hover{background:var(--co);filter:brightness(1.15)}
 .qchip{display:none;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 4px 3px 3px;margin-inline-start:4px;font-size:13px;white-space:nowrap}
 .qchip.on{display:flex}.qchip img{width:34px;height:34px;border-radius:50%;object-fit:cover}.qchip button{border:0;background:none;width:30px;height:30px;display:grid;place-items:center;border-radius:50%}
 .acts{display:flex;gap:4px;align-items:center}
-.badge{position:absolute;top:2px;inset-inline-end:0;min-width:19px;height:19px;border-radius:10px;background:var(--sf);color:#1b1300;font:700 11.5px/19px "DM Sans",sans-serif;text-align:center;padding:0 5px}
+.badge{position:absolute;top:2px;inset-inline-end:0;min-width:19px;height:19px;border-radius:10px;background:#222;color:#fff;font:700 11.5px/19px var(--fb),sans-serif;text-align:center;padding:0 5px}
 .lang{border:1px solid var(--line);background:none;border-radius:999px;height:40px;padding:0 13px;font-weight:700;font-size:14px;display:flex;align-items:center;gap:6px}
-.lang:lang(ur){font-family:"DM Sans",sans-serif}
+.lang:lang(ur){font-family:var(--fb),sans-serif}
+.acts .ib,.acts .lang{color:#fff}.acts .ib:hover{background:rgb(255 255 255/.16)}.acts .lang{border-color:rgb(255 255 255/.55)}
 .sugg{position:absolute;top:calc(100% + 8px);inset-inline:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 14px 40px rgb(10 20 60/.16);padding:6px;display:none;z-index:40}
 .sugg.on{display:block}.sugg a{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--ink)}.sugg a:hover,.sugg a.hl{background:var(--wash)}.sugg img{width:42px;height:42px;border-radius:8px;object-fit:cover}.sugg span small{display:block;color:var(--mut);font-size:13px}
 nav.cats{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}nav.cats::-webkit-scrollbar{display:none}
-nav.cats a{flex:none;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;padding:6px 14px;border-radius:999px}nav.cats a:hover,nav.cats a.on{background:var(--wash);color:var(--coi)}
+nav.cats a{flex:none;text-decoration:none;color:#fff;font-weight:600;font-size:15px;padding:6px 14px;border-radius:999px}nav.cats a:hover{background:rgb(255 255 255/.18)}nav.cats a.on{background:#fff;color:var(--co)}
 @media(max-width:820px){.hd{grid-template-columns:minmax(0,1fr) auto}.hd .sbar{grid-column:1/-1;order:3}.logo small{display:none}.lang span{display:none}}
 </style>
 <div class="ann" id="ann">Cash on delivery across Pakistan · Free delivery on orders over Rs 3,000</div>
 <header>
   <div class="wrap hd">
-    <a class="logo" href="#home" aria-label="Multan Home Store home">
-      <span class="mark"><svg viewBox="0 0 40 40" width="30" height="30"><path d="M20 3l4.6 12.4L37 20l-12.4 4.6L20 37l-4.6-12.4L3 20l12.4-4.6z" fill="#fff"/><circle cx="20" cy="20" r="4.6" fill="#1f9bb0"/></svg></span>
-      <span><b id="brand">Multan Home Store</b><small id="tagline">Home goods for Pakistan</small></span>
+    <a class="logo" href="#home" aria-label="Homecast home">
+      <span class="mark"><svg viewBox="0 0 40 40" width="30" height="30"><path d="M6 19.5 20 8l14 11.5V32a2 2 0 0 1-2 2h-8v-9h-8v9H8a2 2 0 0 1-2-2z" fill="#f26100"/><circle cx="20" cy="18" r="2.6" fill="#fff"/></svg></span>
+      <span><b id="brand">homecast</b><small id="tagline">Home goods for Pakistan</small></span>
     </a>
     <form class="sbar" id="sbar" role="search" autocomplete="off">
       <button class="ib" type="submit" aria-label="Search" id="sgo"></button>
@@ -82,40 +84,45 @@ main{min-height:60vh}
 section{padding-block:44px}
 .sh{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
 .sh h2{font-size:clamp(26px,3.4vw,36px)}.sh p{margin:6px 0 0;color:var(--mut)}.sh a{font-weight:700;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
-.hero{padding-block:34px 40px}
-.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:34px;align-items:center}
-.hero h1{font-size:clamp(36px,5.2vw,58px);letter-spacing:-.02em}
-:lang(ur) .hero h1{font-size:clamp(30px,4.2vw,46px)}
-.hero p.lead{font-size:18px;color:var(--mut);max-width:34em;margin:18px 0 26px}
-.hbtns{display:flex;gap:12px;flex-wrap:wrap}
-.hfacts{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:var(--mut);font-size:15px}.hfacts span{display:flex;gap:8px;align-items:center}.hfacts svg{color:var(--tq)}
-.collage{border-radius:24px;padding:18px;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:14px;aspect-ratio:1.08}
-.collage a{position:relative;display:block;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgb(20 40 110/.18)}
-.collage a:first-child{grid-row:1/3}.collage img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.collage a:hover img{transform:scale(1.04)}
-.collage span{position:absolute;inset-inline-start:10px;bottom:10px;background:rgb(255 255 255/.94);color:#141a33;border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:700}
-@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr);gap:22px}.collage{aspect-ratio:1.45;padding:12px;gap:10px;order:-1}}
-@media(max-width:600px){.hero{padding-block:18px 26px}.hero p.lead{font-size:16.5px;margin:12px 0 18px}.hbtns .btn{flex:1 1 auto;padding:0 14px}.hfacts{display:none}.ann{font-size:13px}.logo b{font-size:18px}section{padding-block:34px}}
+.hero{padding-block:18px 6px}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:center;background:linear-gradient(110deg,#e05200 0%,#f26100 50%,#ffa53a 100%);border-radius:24px;padding:34px;color:#fff;overflow:hidden}
+.kick{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:#fff;background:rgb(255 255 255/.18);border-radius:999px;padding:5px 14px 5px 8px;margin-bottom:16px}.kick svg{width:18px;height:18px}
+.hero h1{font-size:clamp(34px,4.8vw,58px);letter-spacing:-.035em;color:#fff;font-weight:800}
+:lang(ur) .hero h1{font-size:clamp(28px,4vw,44px)}
+.hero p.lead{font-size:18px;color:#fff6ee;max-width:34em;margin:16px 0 22px}
+.spanel{background:#fff;color:var(--ink);border-radius:20px;padding:14px;display:grid;gap:12px;max-width:560px;box-shadow:0 14px 34px rgb(120 40 0/.25)}
+.srow{display:flex;gap:10px;flex-wrap:wrap}.srow .btn{flex:1 1 auto}
+.trow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:14px}
+.trow .tries{display:flex;gap:8px}.trow .tries button{width:50px;height:50px;border-radius:12px;overflow:hidden;border:2px solid var(--line);padding:0;background:none}.trow .tries button:hover{border-color:var(--co)}.trow .tries img{width:100%;height:100%;object-fit:cover;display:block}
+.hfacts{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;color:#fff;font-size:15px;font-weight:500}.hfacts span{display:flex;gap:8px;align-items:center}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;aspect-ratio:1.1}
+.bento a{position:relative;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 10px 26px rgb(120 40 0/.22)}
+.bento a:nth-child(1){grid-column:1/3;grid-row:1/3}.bento a:nth-child(5){grid-column:2/4}
+.bento img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.bento a:hover img{transform:scale(1.05)}
+.bento span{position:absolute;inset-inline-start:8px;bottom:8px;background:var(--co);color:#fff;border-radius:999px;padding:3px 11px;font-size:13.5px;font-weight:800}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);gap:22px;padding:20px}.bento{aspect-ratio:1.35;order:-1}}
+@media(max-width:600px){.hero{padding-block:10px 0}.hgrid{border-radius:18px;padding:14px}.hero p.lead{font-size:16px;margin:10px 0 16px}.hfacts{display:none}.logo b{font-size:23px}section{padding-block:30px}.kick{display:none}.bento{gap:6px}}
 </style>
 <main id="view" tabindex="-1"></main>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(186px,1fr));gap:14px}
 @media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
-.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
-.card:hover{box-shadow:0 14px 34px rgb(20 40 110/.13);transform:translateY(-2px)}
-.card .ph{position:relative;display:block;aspect-ratio:1;background:#f3f1ee;overflow:hidden}.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
-.card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.card h3{font:700 16px/1.25 "DM Sans",sans-serif}:lang(ur) .card h3{font:600 15px/1.9 "Noto Nastaliq Urdu",serif}
+.card{position:relative;background:var(--card);border:0;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 8px 26px rgb(0 0 0/.12);transform:translateY(-2px)}
+.card .ph{position:relative;display:block;aspect-ratio:1;background:#f5f5f5;overflow:hidden}.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card .bd{padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{font:500 14.5px/1.35 var(--fb),sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}:lang(ur) .card h3{font:600 14.5px/1.9 "Noto Nastaliq Urdu",serif}
 .card h3 a{color:var(--ink);text-decoration:none}.card .sub{color:var(--mut);font-size:13.5px}
 .card .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px}
-.price{font:800 18px/1 Outfit,sans-serif;color:var(--ink)}:lang(ur) .price{font-family:Outfit,sans-serif}
-.price small{font:500 12.5px "DM Sans",sans-serif;color:var(--mut);display:block;margin-top:4px}
-.add{width:44px;height:44px;border-radius:12px;border:0;background:var(--co);color:#fff;display:grid;place-items:center}.add:hover{filter:brightness(1.15)}
+.price{font:800 19px/1 var(--fh),sans-serif;color:var(--pr)}:lang(ur) .price{font-family:var(--fh),sans-serif}
+.price small{font:500 12.5px var(--fb),sans-serif;color:var(--mut);display:block;margin-top:4px}
+.add{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--co);background:#fff;color:var(--co);display:grid;place-items:center}.add:hover{background:var(--co);color:#fff}
 .heart{position:absolute;top:10px;inset-inline-end:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgb(255 255 255/.92);color:#141a33;display:grid;place-items:center}
 .heart.on{color:#d92d5b}.heart.on svg{fill:currentColor}
 .tags{position:absolute;top:10px;inset-inline-start:10px;display:flex;flex-direction:column;gap:5px;align-items:flex-start}
 .tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--co);color:#fff;line-height:1.5}
-.tag.top{background:var(--sf);color:#1b1300}.tag.summer{background:#e8452c}.tag.new{background:var(--tq)}.tag.pre{background:#141a33}
+.tag.top{background:var(--co);color:#fff}.tag.summer{background:#e02424}.tag.new{background:#0a8800}.tag.pre{background:#222;color:#fff}
 :lang(ur) .tag{line-height:1.9;font-size:11.5px}
 .match{position:absolute;inset-inline:10px;bottom:10px;background:rgb(255 255 255/.95);color:#141a33;border-radius:10px;padding:6px 10px;font-size:13px;font-weight:700}
 .match i{display:block;height:6px;border-radius:3px;background:#dfe4f3;margin-top:5px;overflow:hidden}.match i b{display:block;height:100%;background:var(--tq)}
@@ -123,32 +130,30 @@ section{padding-block:44px}
 </style>
 
 <style>
-.cattiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-@media(max-width:980px){.cattiles{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:520px){.cattiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.ct{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 10px 14px;border-radius:var(--r);background:var(--wash);text-decoration:none;color:var(--ink);font-weight:700}
-.ct img{width:min(110px,80%);aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--bg)}.ct small{display:block;font-weight:500;color:var(--mut);font-size:13px}
-.ct:hover{background:var(--co);color:#fff}.ct:hover small{color:#dbe3ff}
-.vsband{background:var(--co);color:#fff}
-.vsgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
-.vsband h2{color:#fff;font-size:clamp(28px,3.6vw,40px)}.vsband p{color:#dbe3ff;font-size:17px;margin:14px 0 22px}
-.steps{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}.steps span{background:rgb(255 255 255/.12);border-radius:999px;padding:6px 14px;font-size:14.5px}
-.drop{border:2px dashed rgb(255 255 255/.55);border-radius:20px;padding:26px;text-align:center;background:rgb(255 255 255/.06);display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer}
-.drop.drag,.drop:hover{background:rgb(255 255 255/.14);border-color:#fff}
-.drop .tries{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.drop .tries button{border:2px solid transparent;padding:0;border-radius:12px;overflow:hidden;width:66px;height:66px;background:none}.drop .tries button:hover{border-color:var(--sf)}.drop .tries img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:820px){.vsgrid{grid-template-columns:minmax(0,1fr)}}
+.cattiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.cattiles{display:flex;overflow-x:auto;scrollbar-width:none;gap:14px;padding-bottom:4px}.cattiles .ct{flex:0 0 92px}}
+.ct{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px;line-height:1.3}
+.ct img{width:min(116px,100%);aspect-ratio:1;border-radius:50%;object-fit:cover;background:#f5f5f5;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);transition:box-shadow .2s}
+.ct small{display:block;font-weight:400;color:var(--mut);font-size:12.5px}.ct svg{display:none}.ct:hover img{box-shadow:0 0 0 3px var(--co)}
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;background:#fff4ea;border:0;border-radius:24px;padding:30px}
+.how h2{font-size:clamp(26px,3.2vw,36px)}.how p{color:var(--mut)}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.steps3 div{background:#fff;border-radius:16px;padding:14px;display:grid;gap:6px;font-size:15px}.steps3 b{font:700 28px/1 var(--fh),sans-serif;color:var(--co)}
+.drop{border:2px dashed #ffb27a;border-radius:20px;padding:26px;text-align:center;background:#fff;display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer}
+.drop.drag,.drop:hover{border-color:var(--co)}.drop svg.i{width:36px;height:36px;color:var(--coi)}
+.drop .tries{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.drop .tries button{border:2px solid transparent;padding:0;border-radius:12px;overflow:hidden;width:66px;height:66px;background:none}.drop .tries button:hover{border-color:var(--co)}.drop .tries img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:860px){.how{grid-template-columns:minmax(0,1fr);padding:20px}}@media(max-width:520px){.steps3{grid-template-columns:minmax(0,1fr)}}
 .packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
 .pack{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:16px;display:flex;flex-direction:column;gap:12px}
 .pack .imgs{display:flex;height:104px}.pack .imgs img{width:104px;height:104px;object-fit:cover;border-radius:12px;border:3px solid var(--card);margin-inline-end:-26px;box-shadow:0 6px 16px rgb(20 40 110/.15)}
 .pack h3{font-size:20px}.pack ul{margin:0;padding-inline-start:18px;color:var(--mut);font-size:14.5px}
-.save{color:var(--ok);font-weight:700;font-size:14px}
+.save{color:var(--bad);font-weight:700;font-size:14px}
 .trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .trust div{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:var(--r);background:var(--wash)}.trust svg{color:var(--coi);width:28px;height:28px}.trust b{display:block}.trust span{color:var(--mut);font-size:14px}
 @media(max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.trust{grid-template-columns:minmax(0,1fr)}}
-.season{border-radius:24px;padding:30px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:center;background:#fff4dd;color:#2a1d00}
-.season h2{color:#2a1d00;font-size:clamp(26px,3.2vw,36px)}.season p{color:#5b4a1f}
+.season{border-radius:24px;padding:30px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:center;background:#fff6dc;color:#4a3300}
+.season h2{color:#3d2a00;font-size:clamp(26px,3.2vw,36px)}.season p{color:#6b5320}
 .season .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-:root[data-theme=dark] .season{background:#2b2210;color:#fbe9c0}:root[data-theme=dark] .season h2{color:#fbe9c0}:root[data-theme=dark] .season p{color:#e2cd9a}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .season{background:#2b2210;color:#fbe9c0}:root:not([data-theme=light]) .season h2{color:#fbe9c0}:root:not([data-theme=light]) .season p{color:#e2cd9a}}
 @media(max-width:820px){.season{grid-template-columns:minmax(0,1fr);padding:20px}}
 @media(max-width:520px){.season .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -160,10 +165,17 @@ section{padding-block:44px}
 select,input[type=text],input[type=tel],textarea{border:1.5px solid var(--line);background:var(--card);border-radius:12px;min-height:46px;padding:8px 12px;font-size:16px;width:100%}
 select:focus,input:focus,textarea:focus{border-color:var(--co);outline:none}
 .sortsel{width:auto;min-width:190px}
+.shopl{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+.filters{position:sticky;top:150px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:20px}
+.filters h3{font:600 14.5px/1.4 var(--fb),sans-serif;color:var(--mut);margin-bottom:8px}:lang(ur) .filters h3{font-family:"Noto Nastaliq Urdu",serif;line-height:2}
+.fcats{display:grid;gap:2px}.fcats a{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--ink)}.fcats a:hover{background:var(--wash)}.fcats a.on{background:var(--co);color:#fff}.fcats small{opacity:.7}
+.ftags{display:flex;flex-wrap:wrap;gap:6px}.fmore{display:grid;gap:20px}.fmore[open]>div:first-of-type{margin-top:0}.fmore>summary{list-style:none;display:inline-flex;align-items:center;width:max-content}.fmore>summary::-webkit-details-marker{display:none}.fmore[open]>summary{margin-bottom:14px}@media(min-width:861px){.fmore>summary{display:none}}input[type=range]{width:100%;accent-color:var(--co);height:30px}
+@media(max-width:860px){.shopl{grid-template-columns:minmax(0,1fr);gap:16px}.filters{position:static;gap:14px;padding:12px}.fcats{display:flex;overflow-x:auto;gap:6px;scrollbar-width:none}.fcats a{flex:none;border:1px solid var(--line)}}
 .empty{text-align:center;padding:60px 16px;color:var(--mut)}.empty h3{margin-bottom:8px}
 .crumb{color:var(--mut);font-size:14px;margin-bottom:16px}.crumb a{text-decoration:none}
 .pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;align-items:start}
 .pd .big{border-radius:20px;overflow:hidden;background:#f3f1ee;position:relative}.pd .big img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+@media(min-width:821px){.pd>div:last-child{position:sticky;top:150px}}
 .pd h1{font-size:clamp(28px,3.6vw,40px)}.pd .price{font-size:30px;margin:14px 0 4px}
 .pd .desc{font-size:17px;color:var(--mut);margin:16px 0}
 .pd ul.hl{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}.pd ul.hl li{display:flex;gap:10px;align-items:flex-start}.pd ul.hl svg{color:var(--ok);margin-top:2px}
@@ -188,7 +200,7 @@ label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
 .pay{display:grid;gap:10px}.pay label{display:flex;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:500;margin:0;cursor:pointer}
 .pay label:has(input:checked){border-color:var(--co);background:var(--wash)}.pay input{width:20px;height:20px;accent-color:var(--co)}.pay small{display:block;color:var(--mut);font-size:13px}
 .sum .li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.sum .li img{width:54px;height:54px;border-radius:10px;object-fit:cover}.sum .li div{flex:1}.sum .li small{color:var(--mut);display:block}
-.tot{display:grid;gap:6px;margin-top:12px}.tot div{display:flex;justify-content:space-between}.tot .g{font:800 20px Outfit,sans-serif;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.tot{display:grid;gap:6px;margin-top:12px}.tot div{display:flex;justify-content:space-between}.tot .g{font:800 20px var(--fh),sans-serif;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
 .note{font-size:13px;color:var(--mut)}
 .ord{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:var(--card);margin-bottom:16px}
 .ord.new{border-color:var(--ok);box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 20%,transparent)}
@@ -199,7 +211,7 @@ label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
 
 <style>
 .ov{position:fixed;inset:0;background:rgb(8 14 40/.5);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}.ov.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(420px,100%);background:var(--bg);z-index:60;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .25s ease;box-shadow:-10px 0 40px rgb(8 14 40/.2)}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(420px,100%);background:var(--bg2);border-inline-start:1px solid var(--line);z-index:60;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .25s ease;box-shadow:-10px 0 40px rgb(8 14 40/.2)}
 [dir=rtl] .drawer{transform:translateX(-105%)}.drawer.on,[dir=rtl] .drawer.on{transform:none}
 .dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}.dh h2{font-size:22px}
 .db{flex:1;overflow-y:auto;padding:6px 18px}
@@ -211,13 +223,13 @@ label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
 .ship{font-size:14px}.ship i{display:block;height:7px;background:var(--line);border-radius:4px;margin-top:6px;overflow:hidden}.ship i b{display:block;height:100%;background:var(--ok)}
 .promo{display:flex;gap:8px}.promo input{min-height:42px}
 .modal{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;pointer-events:none;opacity:0;transition:opacity .2s}.modal.on{opacity:1;pointer-events:auto}
-.mbox{background:var(--bg);border-radius:22px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:22px;box-shadow:0 30px 80px rgb(8 14 40/.35)}
+.mbox{background:var(--bg2);border:1px solid var(--line);border-radius:22px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:22px;box-shadow:0 30px 80px rgb(8 14 40/.35)}
 .mbox .drop{border-color:var(--line);background:var(--wash);color:var(--ink)}.mbox .drop.drag,.mbox .drop:hover{border-color:var(--co);background:var(--wash)}
 .mbox .drop svg{color:var(--coi);width:36px;height:36px}
 .prog{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:6px}.prog b{display:block;height:100%;width:0;background:var(--co);transition:width .2s}
 .vsprev{display:flex;gap:14px;align-items:center}.vsprev img{width:84px;height:84px;object-fit:cover;border-radius:12px}
-.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,140%);background:#141a33;color:#fff;border-radius:999px;padding:10px 10px 10px 20px;display:flex;gap:14px;align-items:center;z-index:80;transition:transform .25s;font-size:15px;max-width:calc(100% - 24px)}
-.toast.on{transform:translate(-50%,0)}.toast button{background:var(--sf);color:#1b1300;border:0;border-radius:999px;min-height:38px;padding:0 14px;font-weight:700}
+.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,140%);background:#222;color:#fff;border-radius:999px;padding:10px 10px 10px 20px;display:flex;gap:14px;align-items:center;z-index:80;transition:transform .25s;font-size:15px;max-width:calc(100% - 24px)}
+.toast{visibility:hidden;pointer-events:none}.toast.on{transform:translate(-50%,0);visibility:visible;pointer-events:auto}.toast button{background:var(--co);color:#fff;border:0;border-radius:999px;min-height:38px;padding:0 14px;font-weight:700}
 </style>
 <div class="ov" id="ov"></div>
 <aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true">
@@ -235,12 +247,17 @@ label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
 <div class="toast" id="toast" role="status"><span id="toastTxt"></span><button id="toastBtn" type="button"></button></div>
 
 <style>
-footer{background:#0d1a52;color:#cdd6f6;margin-top:40px}
+footer{background:#1d1d1f;color:#c9c9cc;margin-top:40px}
 footer .fg2{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px;padding-block:40px}
-footer h3{color:#fff;font-size:17px;margin-bottom:10px}footer a{color:#cdd6f6;text-decoration:none;display:block;padding:3px 0}footer a:hover{color:#fff}
+footer h3{color:#fff;font-size:17px;margin-bottom:10px}footer a{color:#c9c9cc;text-decoration:none;display:block;padding:3px 0}footer a:hover{color:#fff}
 footer p{margin:10px 0 0;font-size:15px}
 .fbot{border-top:1px solid rgb(255 255 255/.12);padding-block:16px;font-size:13.5px;color:#9fadd9}
-.ftile{height:14px;background-color:#0d1a52;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M14 0l3 7-3 7-3-7z' fill='%231f9bb0'/%3E%3Ccircle cx='0' cy='7' r='3' fill='%23f4a21d'/%3E%3Ccircle cx='28' cy='7' r='3' fill='%23f4a21d'/%3E%3C/svg%3E")}
+.ftile{height:4px;background:var(--co)}
+.bnav{display:none}
+@media(max-width:760px){.bnav{position:fixed;bottom:0;inset-inline:0;z-index:45;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid var(--line);padding:6px 4px}
+.bnav a,.bnav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11.5px;color:var(--mut);text-decoration:none;border:0;background:none;padding:4px 0;position:relative;min-height:48px}
+.bnav .on{color:var(--co)}.bnav .cam svg{background:var(--co);color:#fff;border-radius:50%;width:42px;height:42px;padding:10px;margin-top:-20px;box-shadow:0 6px 16px rgb(242 97 0/.4)}
+.bnav .badge{top:0;inset-inline-end:24%}body{padding-bottom:68px}.toast{bottom:82px}}
 @media(max-width:820px){footer .fg2{grid-template-columns:repeat(2,minmax(0,1fr))}footer .fg2>div:first-child{grid-column:1/-1}}
 </style>
 <footer>
@@ -248,6 +265,7 @@ footer p{margin:10px 0 0;font-size:15px}
   <div class="wrap fg2" id="foot"></div>
   <div class="wrap fbot" id="fbot"></div>
 </footer>
+<nav class="bnav" id="bnav" aria-label="Quick links"></nav>
 
 <script>
 {
@@ -255,7 +273,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* ---------- icons ---------- */
-const IP={search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',cart:'<path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/>',heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',truck:'<path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',cash:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/>',ret:'<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',shield:'<path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6z"/><path d="m9 12 2 2 4-4"/>',check:'<path d="m5 12 5 5 9-10"/>',upload:'<path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',spark:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',box:'<path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',pin:'<path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>'};
+const IP={search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',cart:'<path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/>',heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',truck:'<path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',cash:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/>',ret:'<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',shield:'<path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6z"/><path d="m9 12 2 2 4-4"/>',check:'<path d="m5 12 5 5 9-10"/>',upload:'<path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',spark:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',box:'<path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',home:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/>',grid:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',pin:'<path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>'};
 const ic=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true">${IP[n]}</svg>`;
 
 /* ---------- catalogue (from the Multan home products guide; prices are sample retail prices inside the guide's ranges) ---------- */
@@ -301,14 +319,14 @@ const PACKS=[
  {id:5,n:['Solar Decoration Pack','سولر ڈیکوریشن پیک'],price:2699,items:[15,15]},
  {id:6,n:['Home Organization Pack','ہوم آرگنائزیشن پیک'],price:1499,items:[20,21,17]}];
 const CITIES=['Multan','Lahore','Karachi','Islamabad','Rawalpindi','Faisalabad','Bahawalpur','Dera Ghazi Khan','Sahiwal','Vehari','Khanewal','Other'];
-const FREE=3000,PROMO='MULTAN10';
+const FREE=3000,PROMO='MULTAN10',PMAX=Math.ceil(Math.max(...P.map(p=>p.price))/100)*100;
 
 /* ---------- text ---------- */
-const T={en:{ann:'Cash on delivery across Pakistan · Free delivery on orders over Rs 3,000',tag:'Home goods for Pakistan',brand:'Multan Home Store',ph:'Search products or upload a photo',all:'All products',home:'Home',packs:'Combo packs',
+const T={en:{ann:'Cash on delivery across Pakistan · Free delivery on orders over Rs 3,000',tag:'Home goods for Pakistan',brand:'Homecast',ph:'Search products or upload a photo',all:'All products',home:'Home',packs:'Combo packs',
  h1:'A beautiful home on a small budget',lead:'Smart kitchen helpers, room décor and summer solutions, picked for Pakistani homes and sent from Multan to your door.',shop:'Shop all products',byphoto:'Search by photo',
  f1:'Cash on delivery',f2:'Delivery across Pakistan',f3:'7-day easy returns',cats:'Shop by category',items:n=>`${n} products`,
  vsT:'Saw it somewhere? Find it here.',vsP:'Upload a photo of any home product, from a shop, a friend’s house or Instagram, and we’ll show you the closest matches in our store.',vs1:'Take or choose a photo',vs2:'AI compares shapes and colours',vs3:'Add the match to your cart',drop:'Drop a photo here or tap to choose',orTry:'Or try one of these sample photos',private:'Your photo is checked on your own device and never uploaded.',
- picks:'Top picks for Multan',picksP:'The five products we recommend first for Multan homes.',viewAll:'View all',packsP:'Small products bundled together, so you pay less for delivery.',save:n=>`You save ${n}`,bundle:'Bundle price',addPack:'Add pack',
+ picks:'Top picks for Multan',picksP:'The products we recommend first for Multan homes.',viewAll:'View all',packsP:'Small products bundled together, so you pay less for delivery.',save:n=>`You save ${n}`,bundle:'Bundle price',addPack:'Add pack',
  season:'Ready for the Multan summer',seasonP:'Window film, roof insulation, solar lights and mosquito mesh. Best months: March to September.',
  t1:'Cash on delivery',t1s:'Pay when your parcel arrives',t2:'Nationwide delivery',t2s:'Rs 150 in Multan, Rs 250 elsewhere',t3:'7-day returns',t3s:'Unused items in original packing',t4:'Checked quality',t4s:'Samples tested before stocking',
  sort:'Sort',sFeat:'Featured',sLow:'Price: low to high',sHigh:'Price: high to low',sName:'Name A–Z',results:(n,q)=>q?`${n} results for “${q}”`:`${n} products`,noRes:'No products found',noResP:'Try a different word, or search with a photo.',clear:'Clear search',
@@ -326,12 +344,12 @@ const T={en:{ann:'Cash on delivery across Pakistan · Free delivery on orders ov
  wishT:'My wishlist',wishNone:'Your wishlist is empty',wishP:'Tap the heart on any product to save it here.',recent:'Recently viewed',
  about:'An online store for affordable products that make Pakistani homes beautiful, comfortable and modern.',fShop:'Shop',fHelp:'Help',fPol:'Store policies',fOrders:'Track my orders',fWish:'Wishlist',fPacks:'Combo packs',fBy:'Search by photo',pol1:'Cash on delivery',pol2:'7-day returns',pol3:'Delivery charges',
  fine:'Sample store built from a Multan home-products business guide. Prices are sample prices; product photos are AI-generated illustrations; orders are not real.',
- pack:'Pack',incl:'Includes',lang:'اردو'},
- ur:{ann:'پورے پاکستان میں کیش آن ڈیلیوری · 3,000 روپے سے زائد آرڈر پر مفت ڈیلیوری',tag:'پاکستانی گھروں کے لیے',brand:'ملتان ہوم اسٹور',ph:'پراڈکٹ تلاش کریں یا تصویر اپلوڈ کریں',all:'تمام مصنوعات',home:'ہوم',packs:'کمبو پیکجز',
+ pack:'Pack',incl:'Includes',lang:'اردو',fCat:'Categories',moreF:'More filters',annI:['Cash on delivery','Free delivery over Rs 3,000','7-day easy returns','Search by photo'],photoS:'Photo search',cartS:'Cart',ordS:'Orders',fPrice:'Max price',fCol:'Collections',kick:'From Multan to all of Pakistan'},
+ ur:{ann:'پورے پاکستان میں کیش آن ڈیلیوری · 3,000 روپے سے زائد آرڈر پر مفت ڈیلیوری',tag:'پاکستانی گھروں کے لیے',brand:'ہوم کاسٹ',ph:'پراڈکٹ تلاش کریں یا تصویر اپلوڈ کریں',all:'تمام مصنوعات',home:'ہوم',packs:'کمبو پیکجز',
  h1:'کم بجٹ میں خوبصورت گھر',lead:'اسمارٹ کچن، کمرے کی سجاوٹ اور گرمی کے حل، پاکستانی گھروں کے لیے منتخب اور ملتان سے آپ کے دروازے تک۔',shop:'تمام مصنوعات دیکھیں',byphoto:'تصویر سے تلاش',
  f1:'کیش آن ڈیلیوری',f2:'پورے پاکستان میں ڈیلیوری',f3:'7 دن میں آسان واپسی',cats:'کیٹیگری کے مطابق خریدیں',items:n=>`${n} مصنوعات`,
  vsT:'کہیں دیکھا؟ یہاں تلاش کریں۔',vsP:'کسی بھی گھریلو چیز کی تصویر اپلوڈ کریں، دکان، کسی دوست کے گھر یا انسٹاگرام سے، اور ہم اپنے اسٹور میں سب سے ملتی جلتی مصنوعات دکھائیں گے۔',vs1:'تصویر لیں یا منتخب کریں',vs2:'اے آئی شکل اور رنگ ملاتا ہے',vs3:'پسندیدہ چیز کارٹ میں ڈالیں',drop:'تصویر یہاں ڈالیں یا منتخب کرنے کے لیے ٹیپ کریں',orTry:'یا ان نمونہ تصاویر میں سے آزمائیں',private:'آپ کی تصویر آپ کے اپنے فون پر چیک ہوتی ہے، کہیں اپلوڈ نہیں ہوتی۔',
- picks:'ملتان کے لیے بہترین انتخاب',picksP:'ملتان کے گھروں کے لیے ہماری پہلی پانچ تجاویز۔',viewAll:'سب دیکھیں',packsP:'چھوٹی اشیا ایک ساتھ، تاکہ ڈیلیوری کا خرچ کم ہو۔',save:n=>`آپ کی بچت ${n}`,bundle:'پیکیج قیمت',addPack:'پیک شامل کریں',
+ picks:'ملتان کے لیے بہترین انتخاب',picksP:'ملتان کے گھروں کے لیے ہماری پہلی تجاویز۔',viewAll:'سب دیکھیں',packsP:'چھوٹی اشیا ایک ساتھ، تاکہ ڈیلیوری کا خرچ کم ہو۔',save:n=>`آپ کی بچت ${n}`,bundle:'پیکیج قیمت',addPack:'پیک شامل کریں',
  season:'ملتان کی گرمی کے لیے تیار',seasonP:'ونڈو فلم، چھت کی انسولیشن، سولر لائٹس اور مچھر جالی۔ بہترین مہینے: مارچ سے ستمبر۔',
  t1:'کیش آن ڈیلیوری',t1s:'پارسل ملنے پر ادائیگی',t2:'ملک بھر میں ڈیلیوری',t2s:'ملتان میں 150، دیگر شہروں میں 250 روپے',t3:'7 دن میں واپسی',t3s:'غیر استعمال شدہ اصل پیکنگ میں',t4:'معیار کی جانچ',t4s:'اسٹاک سے پہلے سیمپل کی جانچ',
  sort:'ترتیب',sFeat:'نمایاں',sLow:'قیمت: کم سے زیادہ',sHigh:'قیمت: زیادہ سے کم',sName:'نام',results:(n,q)=>q?`“${q}” کے ${n} نتائج`:`${n} مصنوعات`,noRes:'کوئی پراڈکٹ نہیں ملی',noResP:'کوئی اور لفظ آزمائیں یا تصویر سے تلاش کریں۔',clear:'تلاش صاف کریں',
@@ -349,11 +367,11 @@ const T={en:{ann:'Cash on delivery across Pakistan · Free delivery on orders ov
  wishT:'میری پسندیدہ فہرست',wishNone:'پسندیدہ فہرست خالی ہے',wishP:'کسی بھی پراڈکٹ پر دل کا نشان دبا کر یہاں محفوظ کریں۔',recent:'حال ہی میں دیکھی گئی',
  about:'ایک آن لائن اسٹور جہاں کم بجٹ میں گھر کو خوبصورت، آرام دہ اور جدید بنانے کی مصنوعات ملتی ہیں۔',fShop:'خریداری',fHelp:'مدد',fPol:'اسٹور پالیسی',fOrders:'میرے آرڈرز',fWish:'پسندیدہ فہرست',fPacks:'کمبو پیکجز',fBy:'تصویر سے تلاش',pol1:'کیش آن ڈیلیوری',pol2:'7 دن میں واپسی',pol3:'ڈیلیوری چارجز',
  fine:'ملتان کی گھریلو مصنوعات کی کاروباری گائیڈ پر مبنی نمونہ اسٹور۔ قیمتیں نمونہ ہیں، تصاویر اے آئی سے تیار کردہ ہیں، آرڈرز حقیقی نہیں۔',
- pack:'پیک',incl:'شامل',lang:'English'}};
+ pack:'پیک',incl:'شامل',lang:'English',fCat:'کیٹیگریز',moreF:'مزید فلٹرز',annI:['کیش آن ڈیلیوری','3,000 روپے سے زائد پر مفت ڈیلیوری','7 دن میں آسان واپسی','تصویر سے تلاش'],photoS:'تصویری تلاش',cartS:'کارٹ',ordS:'آرڈرز',fPrice:'زیادہ سے زیادہ قیمت',fCol:'کلیکشنز',kick:'ملتان سے پورے پاکستان تک'}};
 
 /* ---------- state ---------- */
 const KEY='mhs-store-v1';
-const S={lang:'en',cart:[],wish:[],orders:[],recent:[],promo:'',draft:{city:'Multan',pay:'cod'},q:'',sort:'feat',vq:null,vres:null,lastOrder:null};
+const S={lang:'en',cart:[],wish:[],orders:[],recent:[],promo:'',draft:{city:'Multan',pay:'cod'},q:'',sort:'feat',pmax:PMAX,tag:'',vq:null,vres:null,lastOrder:null};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');for(const k of ['lang','cart','wish','orders','recent','promo','draft'])if(s[k]!=null)S[k]=s[k]}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify({lang:S.lang,cart:S.cart,wish:S.wish,orders:S.orders.slice(0,30),recent:S.recent,promo:S.promo,draft:S.draft}))}catch(e){}}
 const L=()=>S.lang==='ur'?1:0;
@@ -369,11 +387,13 @@ function item(k){if(k[0]==='p'){const p=pById(k.slice(1));return p&&{k,name:p.n[
 /* ---------- static chrome ---------- */
 function chrome(){
  document.documentElement.lang=S.lang;document.documentElement.dir=S.lang==='ur'?'rtl':'ltr';
- $('#ann').textContent=t('ann');$('#brand').textContent=t('brand');$('#tagline').textContent=t('tag');$('#q').placeholder=t('ph');
+ $('#ann').innerHTML=t('annI').map(x=>`<span>${ic('check')}${esc(x)}</span>`).join('');$('#brand').textContent=S.lang==='ur'?t('brand'):'homecast';$('#tagline').textContent=t('tag');$('#q').placeholder=t('ph');
  $('#sgo').innerHTML=ic('search');$('#camBtn').innerHTML=ic('camera');$('#qclr').innerHTML=ic('x');$('#cartClose').innerHTML=ic('x');$('#vsClose').innerHTML=ic('x');
  $('#langBtn').innerHTML=ic('globe')+`<span>${t('lang')}</span>`;$('#langBtn').setAttribute('lang',S.lang==='ur'?'en':'ur');
  $('#wishBtn').innerHTML=ic('heart')+(S.wish.length?`<span class="badge">${S.wish.length}</span>`:'');
  const cn=S.cart.reduce((a,c)=>a+c.q,0);$('#cartBtn').innerHTML=ic('cart')+(cn?`<span class="badge">${cn}</span>`:'');
+ const hb=location.hash.slice(1)||'home';
+ $('#bnav').innerHTML=`<a href="#home" class="${hb==='home'?'on':''}">${ic('home')}${t('home')}</a><a href="#shop" class="${hb==='shop'||hb.startsWith('c-')?'on':''}">${ic('grid')}${t('fCat')}</a><button type="button" class="cam" data-act="vs">${ic('camera')}${t('photoS')}</button><button type="button" data-act="cart">${ic('cart')}${cn?`<span class="badge">${cn}</span>`:''}${t('cartS')}</button><a href="#orders" class="${hb==='orders'?'on':''}">${ic('box')}${t('ordS')}</a>`;
  $('#cartTitle').textContent=t('cart');$('#vsTitle').textContent=t('vsTitle');$('#qtxt').textContent=t('photo');
  const h=location.hash.slice(1);
  $('#catnav').innerHTML=[`<a href="#shop" class="${h==='shop'?'on':''}">${t('all')}</a>`,...CATS.map(c=>`<a href="#c-${c.id}" class="${h==='c-'+c.id?'on':''}">${c[S.lang]}</a>`),`<a href="#packs" class="${h==='packs'?'on':''}">${t('packs')}</a>`].join('');
@@ -407,17 +427,18 @@ const tries=()=>`<div class="tries">${[1,2,3,4].map(i=>`<button type="button" da
 const V={};
 V.home=()=>`
 <section class="hero"><div class="wrap hgrid">
- <div><h1>${t('h1')}</h1><p class="lead">${t('lead')}</p>
-  <div class="hbtns"><a class="btn" href="#shop">${t('shop')}${ic('arrow','flip')}</a><button class="btn alt" data-act="vs">${ic('camera')}${t('byphoto')}</button></div>
+ <div><span class="kick">${ic('pin')}${t('kick')}</span><h1>${t('h1')}</h1><p class="lead">${t('lead')}</p>
+  <div class="spanel"><div class="srow"><button class="btn" data-act="vs">${ic('camera')}${t('byphoto')}</button><a class="btn alt" href="#shop">${t('shop')}${ic('arrow','flip')}</a></div>
+   <div class="trow"><span>${t('orTry')}</span>${tries()}</div></div>
   <div class="hfacts"><span>${ic('cash')}${t('f1')}</span><span>${ic('truck')}${t('f2')}</span><span>${ic('ret')}${t('f3')}</span></div></div>
- <div class="collage tile-bg">${[7,6,12].map(i=>{const p=pById(i);return `<a href="#p-${i}"><img src="${img(i)}" alt="${esc(p.n[L()])}"><span>${fmt(p.price)}</span></a>`}).join('')}</div>
+ <div class="bento">${[7,12,6,2,15].map(i=>{const p=pById(i);return `<a href="#p-${i}"><img src="${img(i)}" alt="${esc(p.n[L()])}"><span>${fmt(p.price)}</span></a>`}).join('')}</div>
 </div></section>
-<section style="padding-top:8px"><div class="wrap">${sh(t('cats'))}<div class="cattiles">${CATS.map(c=>`<a class="ct" href="#c-${c.id}"><img src="${img(c.img)}" alt="" loading="lazy"><span>${c[S.lang]}<small>${t('items')(P.filter(p=>inCat(p,c.id)).length)}</small></span></a>`).join('')}</div></div></section>
-<section class="vsband"><div class="wrap vsgrid">
- <div><h2>${t('vsT')}</h2><p>${t('vsP')}</p><div class="steps"><span>1 · ${t('vs1')}</span><span>2 · ${t('vs2')}</span><span>3 · ${t('vs3')}</span></div><p style="font-size:14.5px;margin:0">${ic('shield')} ${t('private')}</p></div>
- <div class="drop" data-drop tabindex="0" role="button" data-act="pick">${ic('upload')}<b>${t('drop')}</b><span style="font-size:14px;opacity:.85">${t('orTry')}</span>${tries()}</div>
+<section style="padding-top:18px"><div class="wrap">${sh(t('cats'))}<div class="cattiles">${CATS.map(c=>`<a class="ct" href="#c-${c.id}"><img src="${img(c.img)}" alt="" loading="lazy"><span>${c[S.lang]}<small>${t('items')(P.filter(p=>inCat(p,c.id)).length)}</small></span>${ic('arrow','flip')}</a>`).join('')}</div></div></section>
+<section><div class="wrap">${sh(t('picks'),t('picksP'),'#shop',t('viewAll'))}${grid([12,7,6,2,5,15].map(pById))}</div></section>
+<section style="padding-top:0"><div class="wrap how">
+ <div><h2>${t('vsT')}</h2><p>${t('vsP')}</p><div class="steps3"><div><b>1</b><span>${t('vs1')}</span></div><div><b>2</b><span>${t('vs2')}</span></div><div><b>3</b><span>${t('vs3')}</span></div></div><p class="note" style="margin:14px 0 0">${ic('shield')} ${t('private')}</p></div>
+ <div class="drop" data-drop tabindex="0" role="button" data-act="pick">${ic('upload')}<b>${t('drop')}</b><span class="note">${t('orTry')}</span>${tries()}</div>
 </div></section>
-<section><div class="wrap">${sh(t('picks'),t('picksP'),'#shop',t('viewAll'))}${grid([12,7,6,2,15].map(pById))}</div></section>
 <section style="padding-top:0"><div class="wrap season"><div><h2>${t('season')}</h2><p>${t('seasonP')}</p><a class="btn sf" href="#c-solar">${catName('solar')}${ic('arrow','flip')}</a></div>${grid([14,19,18].map(pById))}</div></section>
 <section style="padding-top:0"><div class="wrap">${sh(t('packs'),t('packsP'),'#packs',t('viewAll'))}<div class="packs">${PACKS.slice(0,3).map(packCard).join('')}</div></div></section>
 <section style="padding-top:0"><div class="wrap trust">
@@ -427,18 +448,27 @@ ${S.recent.length?`<section style="padding-top:0"><div class="wrap">${sh(t('rece
 
 function shopView(cat){
  const q=S.q.trim().toLowerCase();
- let list=P.filter(p=>!cat||inCat(p,cat));
+ let list=P.filter(p=>(!cat||inCat(p,cat))&&p.price<=S.pmax&&(!S.tag||p.tags.includes(S.tag)));
  if(q){const words=q.split(/\s+/);list=list.filter(p=>{const hay=(p.n.join(' ')+' '+p.d.join(' ')+' '+p.k+' '+catName(p.cat)).toLowerCase();return words.every(w=>hay.includes(w))})}
  const s=S.sort;if(s==='low')list=[...list].sort((a,b)=>a.price-b.price);if(s==='high')list=[...list].sort((a,b)=>b.price-a.price);if(s==='name')list=[...list].sort((a,b)=>a.n[L()].localeCompare(b.n[L()]));
  const title=cat?catName(cat):t('all');
  return `<section><div class="wrap">
  <div class="crumb"><a href="#home">${t('home')}</a> / ${esc(title)}</div>
- ${sh(esc(title),esc(t('results')(list.length,S.q.trim())))}
- <div class="toolbar"><div class="chips"><a class="chip ${!cat?'on':''}" href="#shop" style="display:inline-flex;align-items:center;text-decoration:none">${t('all')}</a>${CATS.map(c=>`<a class="chip ${cat===c.id?'on':''}" href="#c-${c.id}" style="display:inline-flex;align-items:center;text-decoration:none">${c[S.lang]}</a>`).join('')}</div>
- <label style="display:flex;gap:8px;align-items:center;margin:0">${t('sort')}<select class="sortsel" id="sort">${[['feat','sFeat'],['low','sLow'],['high','sHigh'],['name','sName']].map(([v,k])=>`<option value="${v}" ${S.sort===v?'selected':''}>${t(k)}</option>`).join('')}</select></label></div>
- ${S.q.trim()?`<p><button class="chip" data-act="clearq">${ic('x')} ${t('clear')}</button></p>`:''}
- <div id="list">${list.length?grid(list):`<div class="empty"><h3>${t('noRes')}</h3><p>${t('noResP')}</p><button class="btn" data-act="vs">${ic('camera')}${t('byphoto')}</button></div>`}</div>
- </div></section>`}
+ ${sh(esc(title))}
+ <div class="shopl">
+  <aside class="filters" aria-label="${t('fCat')}">
+   <div><h3>${t('fCat')}</h3><div class="fcats"><a href="#shop" class="${!cat?'on':''}">${t('all')}<small>${P.length}</small></a>${CATS.map(c=>`<a href="#c-${c.id}" class="${cat===c.id?'on':''}">${c[S.lang]}<small>${P.filter(p=>inCat(p,c.id)).length}</small></a>`).join('')}</div></div>
+   <details class="fmore" ${innerWidth>860||S.tag||S.pmax<PMAX?'open':''}><summary class="chip">${t('moreF')}</summary>
+   <div><h3><label for="pmax" style="display:inline;margin:0;font:inherit">${t('fPrice')}</label>: <span id="pmaxOut">${fmt(S.pmax)}</span></h3><input type="range" id="pmax" min="300" max="${PMAX}" step="100" value="${S.pmax}"></div>
+   <div><h3>${t('fCol')}</h3><div class="ftags">${['top','new','summer','pre'].map(g=>`<button class="chip ${S.tag===g?'on':''}" data-act="tag" data-tag="${g}" aria-pressed="${S.tag===g}">${t('tg')[g]}</button>`).join('')}</div></div></details>
+  </aside>
+  <div>
+   <div class="toolbar"><p style="margin:0;color:var(--mut)">${esc(t('results')(list.length,S.q.trim()))}</p>
+   <label style="display:flex;gap:8px;align-items:center;margin:0">${t('sort')}<select class="sortsel" id="sort">${[['feat','sFeat'],['low','sLow'],['high','sHigh'],['name','sName']].map(([v,k])=>`<option value="${v}" ${S.sort===v?'selected':''}>${t(k)}</option>`).join('')}</select></label></div>
+   ${S.q.trim()?`<p><button class="chip" data-act="clearq">${ic('x')} ${t('clear')}</button></p>`:''}
+   <div id="list">${list.length?grid(list):`<div class="empty"><h3>${t('noRes')}</h3><p>${t('noResP')}</p><button class="btn" data-act="vs">${ic('camera')}${t('byphoto')}</button></div>`}</div>
+  </div>
+ </div></div></section>`}
 V.shop=()=>shopView('');
 
 function productView(id){
@@ -623,6 +653,8 @@ document.addEventListener('click',e=>{
  else if(act==='vs'){e.preventDefault();vsModal()}
  else if(act==='pick'){if(e.target.closest('[data-act=try]'))return;e.preventDefault();$('#file').click()}
  else if(act==='try'){e.preventDefault();e.stopPropagation();runVisual(a.dataset.src)}
+ else if(act==='cart'){openCart()}
+ else if(act==='tag'){S.tag=S.tag===a.dataset.tag?'':a.dataset.tag;render()}
  else if(act==='clearq'){S.q='';$('#q').value='';render()}
 });
 $('#cartBtn').onclick=openCart;$('#cartClose').onclick=closeAll;$('#ov').onclick=closeAll;$('#vsClose').onclick=closeAll;
@@ -634,15 +666,15 @@ $('#sbar').onsubmit=e=>{e.preventDefault();const box=$('#sugg');const h=box.quer
 $('#q').addEventListener('input',suggest);
 $('#q').addEventListener('keydown',e=>{const items=$$('#sugg a');if(!items.length)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();hl=(hl+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items.forEach((x,i)=>x.classList.toggle('hl',i===hl))}if(e.key==='Escape')$('#sugg').classList.remove('on')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();if(e.key==='Enter'&&e.target.matches('[data-drop]')){e.preventDefault();$('#file').click()}});
-document.addEventListener('change',e=>{if(e.target.id==='sort'){S.sort=e.target.value;render()}if(e.target.id==='f-city'){S.draft.city=e.target.value;save();render()}if(e.target.name==='pay'){S.draft.pay=e.target.value;save()}});
-document.addEventListener('input',e=>{const m={'f-name':'name','f-phone':'phone','f-addr':'addr','f-notes':'notes'}[e.target.id];if(m){S.draft[m]=e.target.value;save()}});
+document.addEventListener('change',e=>{if(e.target.id==='pmax'){S.pmax=+e.target.value;render()}if(e.target.id==='sort'){S.sort=e.target.value;render()}if(e.target.id==='f-city'){S.draft.city=e.target.value;save();render()}if(e.target.name==='pay'){S.draft.pay=e.target.value;save()}});
+document.addEventListener('input',e=>{if(e.target.id==='pmax'){const o=$('#pmaxOut');if(o)o.textContent=fmt(+e.target.value)}const m={'f-name':'name','f-phone':'phone','f-addr':'addr','f-notes':'notes'}[e.target.id];if(m){S.draft[m]=e.target.value;save()}});
 document.addEventListener('submit',e=>{
  if(e.target.id==='promoForm'){e.preventDefault();const v=$('#promoIn').value.trim().toUpperCase();if(v===PROMO){S.promo=PROMO;save();renderCart();if(location.hash==='#checkout')render()}else{S.promo='';save();renderCart();$('#promoMsg').innerHTML=`<span style="color:var(--bad)">${t('promoBad')}</span>`}}
  if(e.target.id==='ckForm'){e.preventDefault();const d=S.draft;let ok=true;
   const chk=(id,cond,msg)=>{$('#e-'+id).textContent=cond?'':msg;if(!cond){if(ok)$('#f-'+id).focus();ok=false}};
   chk('name',(d.name||'').trim().length>=2,t('eName'));chk('phone',/^(\+92|0092|0)?3\d{2}[\s-]?\d{7}$/.test((d.phone||'').replace(/\s+/g,'')),t('ePhone'));chk('addr',(d.addr||'').trim().length>=6,t('eAddr'));
   if(!ok)return;const x=cartTotals();
-  const o={id:'MHS-'+Math.floor(10000+Math.random()*90000),at:Date.now(),items:S.cart.map(c=>({...c})),total:x.total,city:d.city,pay:d.pay||'cod',status:0};
+  const o={id:'HC-'+Math.floor(10000+Math.random()*90000),at:Date.now(),items:S.cart.map(c=>({...c})),total:x.total,city:d.city,pay:d.pay||'cod',status:0};
   S.orders.unshift(o);S.lastOrder=o.id;S.cart=[];S.promo='';S.draft={city:d.city,pay:d.pay,name:d.name,phone:d.phone,addr:d.addr};save();location.hash='orders'}});
 ['dragenter','dragover'].forEach(ev=>document.addEventListener(ev,e=>{const z=e.target.closest?.('[data-drop],#sbar');if(z){e.preventDefault();z.classList.add('drag')}}));
 ['dragleave','drop'].forEach(ev=>document.addEventListener(ev,e=>{const z=e.target.closest?.('[data-drop],#sbar');if(z){e.preventDefault();z.classList.remove('drag');if(ev==='drop'){const f=e.dataTransfer?.files?.[0];if(f)useFile(f)}}}));
